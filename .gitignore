@@ -1,0 +1,13 @@
+# Raw data CSVs (download from Kaggle: Brazilian E-Commerce Public Dataset by Olist)
+data/
+*.csv
+
+# Power BI backup / temp files
+*.pbix.bak
+
+# Environment / Local secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
