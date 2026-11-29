@@ -69,7 +69,7 @@ Before calculating any executive KPI, all 9 raw tables are audited in PostgreSQL
 
 ### 1. Sales & Revenue Performance
 - **Rapid Scale & Seasonal Surge**: Across the **20 complete operational months (`2017-01` – `2018-08`)**, monthly GMV expanded **7.7×** from `R$ 127.5K` (`750` orders) to `R$ 985.5K` (`6,351` orders), peaking during **Black Friday (Nov 2017)** at **R$ 1.15M** (`7,288` orders, `+53.5%` MoM).
-- **Category Concentration**: The top 10 product categories generate **57.4% of total GMV** (`R$ 8.82M`), led by **`health_beauty` (R$ 1.41M, 9.16%)**, **`watches_gifts` (R$ 1.26M, 8.20%)**, and **`bed_bath_table` (R$ 1.23M, 7.95%)**. Notably, `bed_bath_table` is #1 in order volume (`9,272` orders) but has the **lowest average review score (`3.92 ★`)** among the top 10 categories.
+- **Category Concentration**: The top 10 product categories generate **62.4% of total GMV** (`R$ 9.62M`), led by **`health_beauty` (R$ 1.41M, 9.16%)**, **`watches_gifts` (R$ 1.26M, 8.20%)**, and **`bed_bath_table` (R$ 1.23M, 7.95%)**. Notably, `bed_bath_table` is #1 in order volume (`9,272` orders) but has the **lowest average review score (`3.92 ★`)** among the top 10 categories.
 
 ### 2. Operations & Delivery SLA — The 4-Day SLA Cliff
 Delivery reliability is the single dominant driver of customer satisfaction. Breaking delays into granular SLA buckets reveals a **sharp cliff after 3 days late**:
@@ -132,11 +132,23 @@ The Power BI model connects directly to PostgreSQL's `mart` schema using clean s
 | Page | Executive Focus | Key Visuals |
 |---|---|---|
 | **1. Executive Overview** | Headline KPIs, 20-month GMV growth & category leaders | 5 KPI Cards, Monthly GMV/Orders Combo Chart, Top 8 Categories, DQ Health Badge |
-| **2. Sales & Sellers** | Category Pareto, review quality & SP seller concentration | Category GMV vs. Review Table, Top 10% Seller Pareto Donut, Top 10 Sellers Leaderboard |
-| **3. Operations & SLA** | 4-Day SLA Cliff, regional delivery map & carrier spikes | SLA Bucket Cliff Chart, Monthly Late Rate Trend, Brazil State SLA Map, Intra vs. Interstate Card |
-| **4. Customers & Payments** | Repeat vs. one-time buyers & credit installment behavior | Repeat Rate Donut, LTV Comparison, Payment Share & Avg Installments vs. Ticket Size |
+| **2. Sales & Sellers** | Category Pareto, review quality & SP seller concentration | Category GMV vs. Review Table, Top 10% Seller Pareto Donut, Top 8 Sellers Leaderboard |
+| **3. Operations & SLA** | 4-Day SLA Cliff, regional delivery table & carrier spikes | SLA Bucket Cliff Chart, Monthly Late Rate Trend, Worst-SLA States Table, Intra vs. Interstate Card |
+| **4. Customers & Payments** | Repeat vs. one-time buyers & credit installment behavior | Repeat Rate Donut, Order Frequency & LTV Table, Payment Mix & Installment Ticket Size |
 
-> **Dashboard Screenshots:** Export your 4 Power BI pages (`1920×1080` PNG) into `assets/screenshots/` following [`power_bi/power_bi_build_guide.md`](power_bi/power_bi_build_guide.md) to showcase visual previews directly in this repository.
+### Dashboard Preview Gallery
+
+#### Page 1 — Executive Overview
+![Page 1: Executive Overview](assets/screenshots/01_executive_overview.png)
+
+#### Page 2 — Sales, Categories & Sellers
+![Page 2: Sales, Categories & Sellers](assets/screenshots/02_sales_and_sellers.png)
+
+#### Page 3 — Operations & Delivery SLA
+![Page 3: Operations & Delivery SLA](assets/screenshots/03_operations_sla.png)
+
+#### Page 4 — Customers & Payments
+![Page 4: Customers & Payments](assets/screenshots/04_customers_payments.png)
 
 ---
 
